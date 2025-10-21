@@ -1,2 +1,2 @@
 # 721Practice
-for ICA
+for In Class Activity, BIOSTAT 721
